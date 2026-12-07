@@ -1,0 +1,15 @@
+openai
+langchain-openai
+langchain-experimental
+tiktoken
+PyPDF2
+autogen[openai]
+pandas
+pyftpdlib 
+pypdf
+notebook
+flake8
+requests
+fastapi
+uvicorn
+python-multipart
