@@ -1,0 +1,12 @@
+.git
+.venv
+__pycache__
+*.pyc
+.env
+logs.db
+logs.db-*
+reports/*.json
+!reports/.gitkeep
+samples/live_windows_events.json
+samples/uploaded_log.json
+llm_working_folder
